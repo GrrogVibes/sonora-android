@@ -33,7 +33,7 @@ jobs:
 
       # JDK 17 — the same version the build script expects.
       - name: Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "17"
@@ -127,7 +127,7 @@ jobs:
           printf '\n**This project is 110%% vibe-coded via [Hermes Agent](https://hermes-agent.nousresearch.com). It works on my phone; I have no idea what happens on yours — use it at your own risk.**\n' >> notes.md
           printf '\nThe APK is debug-signed (no release keystore) and arm64-v8a only. See the README for build instructions, licences and known gaps.\n' >> notes.md
 
-      - uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: dist/*
           body_path: notes.md
